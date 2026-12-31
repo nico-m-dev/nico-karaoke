@@ -13,7 +13,7 @@ All notable changes to Nico Karaoke are recorded here. The format follows
 - Updated `serde_json` to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650,
   `cookie` to 0.18.3 for RUSTSEC-2026-0594, and `serde` to 1.0.230.
 - Updated the web dev toolchain with `cross-spawn` 7.1.2 and `minimatch`
-  11.0.11 for their advisories.
+  11.0.31 for their advisories.
 - Refreshed `.cargo/audit.toml`; the remaining ignored advisories are still
   blocked upstream.
 
