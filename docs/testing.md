@@ -307,6 +307,9 @@ AppImage and an NSIS installer, built and signed by the release workflow.
 - The owner confirmed the first end-to-end in-app update on Windows: the installed 1.1.0 found
   and installed 1.2.0, and the updated build ran smoothly. The new large-display lyric sizing
   and the library changes were accepted in that build.
+- `v1.2.2` built and was published on 2026-12-31. CI and the release workflow passed; the draft
+  contained the AppImage, NSIS installer, both signatures, `latest.json`, and `SHA256SUMS.txt`.
+  An anonymous request to `releases/latest/download/latest.json` returned version 1.2.2.
 
 ## Manual player matrix
 
