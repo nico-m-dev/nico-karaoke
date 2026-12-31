@@ -3,7 +3,7 @@
 # upstream Tauri/gtk/updater release. New advisories still fail the audit.
 # Review this list when Tauri, gtk or tauri-plugin-updater moves.
 #
-# Reviewed: 2026-11-22
+# Reviewed: 2026-12-31
 
 ignore = [
   # glib 0.18 is unsound. gtk 0.18.2 (via Tauri/tao/wry/muda) requires ^0.18,
