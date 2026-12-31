@@ -4,6 +4,19 @@ All notable changes to Nico Karaoke are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.2] - 2026-12-31
+
+### Security
+
+- Updated `zbus` to 5.19.2 to fix RUSTSEC-2026-0724, where a message with an
+  unknown header field could cut a program off from D-Bus.
+- Updated `serde_json` to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650,
+  `cookie` to 0.18.3 for RUSTSEC-2026-0594, and `serde` to 1.0.230.
+- Updated the web dev toolchain with `cross-spawn` 7.1.2 and `minimatch`
+  11.0.11 for their advisories.
+- Refreshed `.cargo/audit.toml`; the remaining ignored advisories are still
+  blocked upstream.
+
 ## [1.2.1] - 2026-11-22
 
 ### Security
